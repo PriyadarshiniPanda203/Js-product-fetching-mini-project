@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Student Management</title>
+
+    <style>
+        body {
+            font-family: system-ui, Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 24px;
+            background: #bdbde4;
+            color: #1a1a1a;
+        }
+
+        h1 {
+            margin-bottom: 4px;
+        }
+
+        .subtitle {
+            color: #666;
+            margin-top: 0;
+            font-size: 14px;
+        }
+
+        section {
+            background: #fff;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 16px 20px;
+            margin-bottom: 16px;
+        }
+
+        h2 {
+            font-size: 16px;
+            margin: 0 0 12px;
+            color: #2b4c7e;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            font-size: 14px;
+            background-color: #bdbde4;
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 8px 10px;
+            text-align: left;
+        }
+
+        th {
+            background: #eef2f7;
+        }
+
+        .value {
+            font-size: 15px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #eef2f7;
+            border-radius: 4px;
+            padding: 3px 8px;
+            margin: 0 6px 6px 0;
+            font-size: 13px;
+        }
+    </style>
+
+</head>
+
+<body>
+    <h1>Student Management</h1>
+
+
+    <!-- 1. All Students -->
+
+    <section>
+
+        <button id="all-students">All Students</button>
+
+        <div id="div-1"></div>
+
+    </section>
+
+
+    <!-- 2. Names in Uppercase -->
+
+    <section>
+
+        <button id="upper-btn">Names in Uppercase</button>
+
+        <div id="upper-names"></div>
+
+    </section>
+<!-- search section -->
+        <div class="search-box">
+
+            <h2>Find Student</h2>
+
+            <input type="number" id="student-id" placeholder="Enter Student ID">
+
+            <button id="search-btn">
+                Search
+            </button>
+
+            <div id="student-result"></div>
+
+        </div>
+    
+
+
+    <!-- 4. Students Scoring Above 80 -->
+
+    <section>
+
+        <button id="above80-btn">Students Scoring Above 80</button>
+
+        <div id="above-80"></div>
+
+    </section>
+
+
+    <!-- 5. Average Marks -->
+
+    <section>
+
+        <button id="average-btn">Average Marks</button>
+
+        <div id="average-marks" class="value"></div>
+
+    </section>
+
+
+    <!-- 6. Highest Scoring Student -->
+
+    <section>
+
+        <button id="highest-btn">Highest Scoring Student</button>
+
+        <div id="highest-scorer" class="value"></div>
+
+    </section>
+
+
+    <!-- 7. Lowest Scoring Student -->
+
+    <section>
+
+        <button id="lowest-btn">Lowest Scoring Student</button>
+
+        <div id="lowest-scorer" class="value"></div>
+
+    </section>
+
+
+    <script type="module" src="app.js"></script>
+
+</body>
+
+</html>
